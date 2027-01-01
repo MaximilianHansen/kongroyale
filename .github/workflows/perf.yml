@@ -43,7 +43,7 @@ jobs:
           fi
           echo "mode=$mode" >> "$GITHUB_OUTPUT"
           echo "host tick A/B: $mode (base is main at $(git rev-parse --short HEAD^1))"
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         if: steps.decide.outputs.mode != 'skip'
         with:
           node-version: 22
